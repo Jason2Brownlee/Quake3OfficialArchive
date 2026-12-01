@@ -9,6 +9,11 @@ MacQ3Test_1_08.bin
 q3test-1.08-glibc-2.i386.rpm
 linuxquake3.tar.gz
 
+# variations on filenames
+q3test-103-glibc-6.i386.rpm
+q3test-linux-107-glibc-4.i386.tar.gz
+q3test-108-glibc-2.i386.rpm
+
 # demos
 MacQ3DemoTEST.bin
 q3DemoTEST.bin
